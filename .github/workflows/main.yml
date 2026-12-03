@@ -14,7 +14,7 @@ jobs:
     strategy:
       matrix:
         ruby:
-          - '3.4.12'
+          - '4.0.10'
 
     steps:
       - uses: actions/checkout@v7
@@ -42,7 +42,7 @@ jobs:
       - name: Set up Ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: '3.4.12'
+          ruby-version: '4.0.10'
           bundler-cache: true
 
       - name: Install system librtlsdr
